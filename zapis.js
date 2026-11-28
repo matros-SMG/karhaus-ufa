@@ -1,4 +1,4 @@
-// Кархаус: запись "работа -> день -> время" в готовое сообщение для WhatsApp/Telegram и фото крупно с лупой.
+// CARHOUSE: запись "работа -> день -> время" в готовое сообщение для WhatsApp/Telegram и фото крупно с лупой.
 // Собрано из общих templates/_styles/style.js (запись) и nogti-198880646478-demo/sliva.js (лайтбокс).
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
@@ -7,7 +7,7 @@
   // ---------- запись: работа, день, время -> сообщение ----------
   const form = $("[data-booking]");
   const bubble = $("[data-bubble]");
-  const greet = "Здравствуйте! Пишу с сайта Кархаус. Хочу записаться в сервис.";
+  const greet = "Здравствуйте! Пишу с сайта CARHOUSE. Хочу записаться в сервис.";
   let touched = false;
   let message = greet;
 
